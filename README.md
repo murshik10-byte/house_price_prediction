@@ -40,8 +40,8 @@ Example:
 ---
 
 ##  Features
-# Data Cleaning  
-# Exploratory Data Analysis (EDA)  
-# Interactive Dashboard  
-# KPI Metrics  
-# Visual Reports  
+ Data Cleaning  
+Exploratory Data Analysis (EDA)  
+Interactive Dashboard  
+KPI Metrics  
+Visual Reports  
